@@ -1,0 +1,117 @@
+/* Basic Reset and Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Light gray background */
+    color: #333; /* Dark text */
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: #2c3e50; /* Dark blue/gray */
+    color: white;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* Company Grid Layout */
+.company-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between cards */
+    flex-wrap: wrap; 
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* Center the grid container */
+}
+
+/* Company Card Styling */
+.company-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    width: 220px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.company-card:hover {
+    transform: translateY(-8px); /* Lift the card slightly */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.company-card img {
+    width: 100px; 
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    /* NOTE: Replace placeholder_*.png with actual logos for best results! */
+}
+
+.company-card h3 {
+    margin: 10px 0;
+    color: #3498db; /* Blue color for company names */
+    font-size: 1.4em;
+}
+
+.company-card button {
+    background-color: #2ecc71; /* Green color for the button */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.company-card button:hover {
+    background-color: #27ae60;
+}
+
+/* Call to Action Section */
+.cta-section {
+    margin: 60px 0 40px;
+}
+
+.general-link {
+    font-size: 1.1em;
+    color: #e74c3c; /* Reddish color for emphasis */
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-bottom: 2px solid #e74c3c;
+    transition: border-bottom-color 0.3s;
+}
+
+.general-link:hover {
+    color: #c0392b;
+    border-bottom-color: #c0392b;
+}
+
+/* Footer Styling */
+footer {
+    padding: 20px;
+    background-color: #ecf0f1;
+    color: #7f8c8d;
+    font-size: 0.9em;
+    margin-top: 50px;
+}
